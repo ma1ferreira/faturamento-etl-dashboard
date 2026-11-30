@@ -8,3 +8,6 @@ font = "sans serif"
 
 [server]
 headless = true
+
+[tool.vercel]
+entrypoint = "main:app"

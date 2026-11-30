@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
 
-from dashboard.ui import (
+from dashboard.main import (
     MOTIVOS,
     carregar_vendas,
     css,

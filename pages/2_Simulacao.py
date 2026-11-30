@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-from dashboard.ui import carregar_vendas, css, garantir_banco
+from dashboard.main import carregar_vendas, css, garantir_banco
 from src.utils.formatting import formatar_moeda_br
 
 st.set_page_config(page_title="Simulacoes", layout="wide")

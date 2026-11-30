@@ -43,3 +43,5 @@ streamlit run Analises.py         # dashboard em localhost
 - **PyArrow**: Gravação dos arquivos Parquet
 - **Pathlib**: Gestão dos caminhos dos arquivos
 - **Pytest**: Suíte de 30 testes (unidade e integração)
+
+![Tela de Analises](faturamento-etl-dashboard/sistema-faturamento-gif-3.gif)

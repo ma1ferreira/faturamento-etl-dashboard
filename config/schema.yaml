@@ -1,0 +1,112 @@
+renomear:
+  ID_Venda: id_venda
+  Data_Venda: data_venda
+  Regiao: regiao
+  Estado: estado
+  Cidade: cidade
+  Categoria_Produto: categoria
+  Produto: produto
+  Quantidade: quantidade
+  Preco_Unitario: preco_unitario
+  Desconto_Percentual: desconto_pct
+  Valor_Bruto: valor_bruto
+  Valor_Desconto: valor_desconto
+  Valor_Total: valor_total
+  Custo_Produto: custo_total
+  Lucro: lucro
+  Margem_Lucro: margem_lucro
+  Vendedor: vendedor
+  Canal_Venda: canal_venda
+  Forma_Pagamento: forma_pagamento
+  Status_Venda: status_venda
+  Avaliacao_Cliente: avaliacao
+
+descartar:
+  - Mes
+  - Dia_da_Semana
+
+obrigatorias:
+  - id_venda
+  - data_venda
+  - regiao
+  - estado
+  - cidade
+  - categoria
+  - produto
+  - quantidade
+  - preco_unitario
+  - valor_bruto
+  - valor_desconto
+  - valor_total
+  - custo_total
+  - lucro
+  - vendedor
+  - canal_venda
+  - forma_pagamento
+  - status_venda
+
+padronizar_texto:
+  - categoria
+  - canal_venda
+  - forma_pagamento
+  - status_venda
+  - regiao
+  - estado
+  - cidade
+  - produto
+  - vendedor
+
+status_faturamento:
+  - Concluída
+
+# regras de validação aplicadas em validate.py
+
+regras:
+  # colunas que não podem estar vazias/nulas
+  campo_vazio_ou_invalido:
+    colunas:
+      - id_venda
+      - data_venda
+      - quantidade
+      - preco_unitario
+      - valor_bruto
+      - valor_total
+      - lucro
+      - vendedor
+
+  # id repetido: a 1ª ocorrência fica válida, as seguintes são rejeitadas
+  id_duplicado:
+    coluna: id_venda
+
+  # quantidade deve estar entre minimo e maximo, regra do negócio
+  quantidade_invalida:
+    minimo: 1
+    maximo: 50
+
+  # valores monetários precisam ser positivos
+  valor_invalido:
+    colunas:
+      - valor_bruto
+      - valor_total
+
+  # preço fora do padrão (IQR em escala log): preços têm cauda longa,
+  # comparar em log evita rejeitar itens legítimos só por serem caros
+  preco_outlier:
+    escala: log
+    multiplicador: 3.0
+    minimo_amostras: 4
+
+  # arredondamento de valores monetários
+  calculo_inconsistente:
+    tolerancia: 0.01
+
+  # data inválida ou deslocada mais de 90 dias da mediana das vendas vizinhas
+  # (janela de 10 vizinhos por lado, ordenados por id_venda)
+  data_suspeita:
+    janela_vizinhos: 10
+    desvio_maximo_dias: 90
+
+  # cidade precisa estar no estado majoritário da própria cidade no dataset.
+  geo_coerente:
+    cidade: cidade
+    estado: estado

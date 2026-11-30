@@ -1,0 +1,12 @@
+# --- runtime ---
+pandas>=2.2            # manipulação de dados (ETL)
+streamlit>=1.54        # dashboard web
+PyYAML>=6.0            # leitura do config/schema.yaml
+pyarrow>=17            # gravação do Parquet (sem ele, load.py cai para CSV)
+matplotlib>=3.8        # gráficos da página de Simulação
+
+# --- desenvolvimento / teste ---
+pytest>=8.0            # suíte de testes (python -m pytest tests/ -q)
+
+# --- futuro: IA generativa (guia em docs/ia-mapeamento-colunas.md) ---
+# openai>=1.40         # ou o SDK do provedor escolhido (Ollama/Gemini/etc.)

@@ -1,4 +1,4 @@
-<img width="1875" height="846" alt="sistema-faturamento-gif-4" src="https://github.com/user-attachments/assets/5eec4b9c-ab8c-462f-8847-e606761f80ef" />Este projeto foi desenvolvido com o objetivo de revisar os conteúdos da matéria "Bases Computacionais da Ciência", aprofundar meus estudos nos princípios iniciais de estruturação de uma pipeline de dados (ETL) e explorar a biblioteca Streamlit para o desenvolvimento de dashboards para análise de dados com Python.
+Este projeto foi desenvolvido com o objetivo de revisar os conteúdos da matéria "Bases Computacionais da Ciência", aprofundar meus estudos nos princípios iniciais de estruturação de uma pipeline de dados (ETL) e explorar a biblioteca Streamlit para o desenvolvimento de dashboards para análise de dados com Python.
 
 A aplicação processa um registro de vendas fictício e exibe um dashboard interativo. Nenhuma linha é descartada em silêncio: as que reprogam nas regras de validação ficam em `data/processed/rejeitados.csv` com o motivo, e o dashboard mostra essa auditoria. O código contém anotações que fiz ao longo do desenvolvimento para fixar conceitos novos.
 
@@ -43,12 +43,13 @@ streamlit run Analises.py         # dashboard em localhost
 - **PyArrow**: Gravação dos arquivos Parquet
 - **Pathlib**: Gestão dos caminhos dos arquivos
 - **Pytest**: Suíte de 30 testes (unidade e integração)
+<br/>
+<img width="1875" height="846" alt="sistema-faturamento-gif-3" src="https://github.com/user-attachments/assets/fe94422d-da34-4713-8215-0136616bc445" />
+<br/>
+<img width="1875" height="846" alt="sistema-faturamento-gif-4" src="https://github.com/user-attachments/assets/753e8d86-4c3d-464e-b3b2-18bd729fab6f" />
+<br/>
+<img width="1875" height="846" alt="sistema-faturamento-gif-5" src="https://github.com/user-attachments/assets/c14f92c5-758e-4bb4-9d6a-e5c01cbabe92" />
 
-<br>
-<img width="1875" height="846" alt="sistema-faturamento-gif-3" src="https://github.com/user-attachments/assets/b1709c90-4291-4a2f-8e56-313c7f437454" />
-<br>
-<img width="1875" height="846" alt="sistema-faturamento-gif-4" src="https://github.com/user-attachments/assets/2c08b7eb-c757-4c9f-9c3c-937d5bee7707" />
-<br>
-<img width="1875" height="846" alt="sistema-faturamento-gif-5" src="https://github.com/user-attachments/assets/c695cda7-e1d7-47f3-9d61-1c7c4c00b821" />
+
 
 

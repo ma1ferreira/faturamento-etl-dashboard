@@ -29,8 +29,7 @@ A aplicação processa um registro de vendas fictício e exibe um dashboard inte
 ```bash
 pip install -r requirements.txt   # dependências
 python -m src.etl.pipeline        # gera o Parquet e o banco SQLite
-streamlit run Analises.py         # dashboard em http://localhost:8501
-python -m pytest tests/ -q        # 30 testes
+streamlit run Analises.py         # dashboard em localhost
 ```
 
 ### Tecnologias Utilizadas
